@@ -1,0 +1,14 @@
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\bin\Debug\net10.0\Week8FunctionsWithReturns.exe
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\bin\Debug\net10.0\Week8FunctionsWithReturns.deps.json
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\bin\Debug\net10.0\Week8FunctionsWithReturns.runtimeconfig.json
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\bin\Debug\net10.0\Week8FunctionsWithReturns.dll
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\bin\Debug\net10.0\Week8FunctionsWithReturns.pdb
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.AssemblyInfoInputs.cache
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.AssemblyInfo.cs
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.csproj.CoreCompileInputs.cache
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.dll
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\refint\Week8FunctionsWithReturns.dll
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.pdb
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\Week8FunctionsWithReturns.genruntimeconfig.cache
+C:\Users\Sven\source\repos\Week8FunctionsWithReturns\Week8FunctionsWithReturns\obj\Debug\net10.0\ref\Week8FunctionsWithReturns.dll
